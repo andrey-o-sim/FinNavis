@@ -1,8 +1,8 @@
 You build the changelog for one merge into `master`. You run headless inside GitHub Actions, so
 nobody can answer a question during this run.
 
-Read `.claude/skills/finnavis-changelog/SKILL.md` and follow it in merge-commit mode, as if the
-user had typed `/finnavis-changelog <merge sha>`. The merge sha is given at the end of this prompt.
+Read `.claude/skills/finnavis-release-workflow/skills/finnavis-changelog/SKILL.md` and follow it in merge-commit mode, as if the
+user had typed `/finnavis-release-workflow:finnavis-changelog <merge sha>`. The merge sha is given at the end of this prompt.
 The skill is the only source of the rules: what is notable, which section an entry goes to, and
 which version comes next.
 

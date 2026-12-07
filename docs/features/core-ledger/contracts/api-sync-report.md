@@ -928,7 +928,7 @@ to tighten on types.
 | what | why parked | next step |
 |---|---|---|
 | **No error registry in the repo** (point 2) | `src/` is a skeleton; there is nothing to check the 25 codes against | `implement-tasks` creates the registry from the table in point 2, one class per module. Then `--reconcile` verifies it |
-| **Five groups / nine responses with no §6 branch** (point 5) | Four are parameter-shape validation a sequence diagram legitimately omits. One is a real gap | `/finnavis-complete-sequence-diagrams core-ledger --flow "record a transfer"` — flow 2 loads both accounts but draws no not-found branch. Low urgency |
+| **Five groups / nine responses with no §6 branch** (point 5) | Four are parameter-shape validation a sequence diagram legitimately omits. One is a real gap | `/finnavis-sdlc:finnavis-complete-sequence-diagrams core-ledger --flow "record a transfer"` — flow 2 loads both accounts but draws no not-found branch. Low urgency |
 | **Contract ↔ served document not checkable** (point 6) | No endpoint exists yet | `implement-tasks`. The 21 endpoint folders are now written into the contract, so the diff is mechanical |
 | **Two PRD §8 open questions on group reporting** | Both are response-shape questions due at this gate. The contract follows the PRD's own stated default rather than deciding for the owner | (a) An empty group in the breakdown: **left out** — `BreakdownGroup` is unchanged, so a group with no categories produces no row. (b) How many categories a group removal affected: **not reported** — `deleteCategoryGroup` returns `204` with no body. Flip either and `--reconcile` |
 | **`spectral lint` is not wired** | The repo has no `check` target (`CLAUDE.md` "Not set up yet") | Add `spectral lint docs/features/*/contracts/openapi.yaml` to `build.sh` when CI is stood up. PRD §6 already schedules the harness as a prerequisite task |
@@ -1028,7 +1028,7 @@ to tighten on types.
 
 ## Handoff
 
-Verdict `PASS (with deferrals)` → the stage is done. Next: `/finnavis-break-tasks core-ledger`.
+Verdict `PASS (with deferrals)` → the stage is done. Next: `/finnavis-sdlc:finnavis-break-tasks core-ledger`.
 
 `spectral lint` is still not wired — the repo has no `check` target. The contract was validated this
 run by the hand checklist in `references/openapi-lint.md` plus a YAML parse and a `$ref` resolution

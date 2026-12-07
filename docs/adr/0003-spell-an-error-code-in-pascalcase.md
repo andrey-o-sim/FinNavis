@@ -60,7 +60,7 @@ What exists in the repository today:
 | `csv-import/sad.md` §8, Error handling row | the envelope, citing ADR-0002 — does not name the case |
 | `core-ledger/contracts/openapi.yaml` | **28 distinct codes** + `pattern: "^[a-z_]+\\.[a-z_]+$"` |
 | `csv-import/contracts/openapi.yaml` | **12 distinct codes** + the same pattern |
-| `.claude/skills/finnavis-api-forge/references/error-catalog.md` | nine examples and the derivation table |
+| `.claude/skills/finnavis-sdlc/skills/finnavis-api-forge/references/error-catalog.md` | nine examples and the derivation table |
 
 No `PRD.md` and no `data-model.md` names a single code. `csv-import/PRD.md` §9 says so outright:
 "the machine names for the refusals listed in §10" are left to the implementation stage. `src/` is a
@@ -93,7 +93,7 @@ will ever have.
 ## Decision outcome
 
 **Chosen: option 2, `Module.ErrorName` in PascalCase.** Decided by the owner on 2026-10-22, during
-`/finnavis-api-forge csv-import --reconcile`, with option 4 considered and set aside on the way.
+`/finnavis-sdlc:finnavis-api-forge csv-import --reconcile`, with option 4 considered and set aside on the way.
 
 It keeps both halves of what the field has to do. The case makes the string an identifier, which is
 what it is — never read by the owner, only compared against a constant. The dot keeps the module
@@ -232,10 +232,10 @@ file by file.
 | 6 | `core-ledger/contracts/api-sync-report.md` | the code table |
 | 7 | `csv-import/contracts/openapi.yaml` | 12 codes, the pattern, the schema description |
 | 8 | `csv-import/contracts/api-sync-report.md` | Section A's `Error` tree and Section B.2's table |
-| 9 | `.claude/skills/finnavis-api-forge/references/error-catalog.md` | nine examples and the derivation table |
-| 10 | `.claude/skills/finnavis-api-forge/templates/openapi.yaml` | the `Error` schema example |
+| 9 | `.claude/skills/finnavis-sdlc/skills/finnavis-api-forge/references/error-catalog.md` | nine examples and the derivation table |
+| 10 | `.claude/skills/finnavis-sdlc/skills/finnavis-api-forge/templates/openapi.yaml` | the `Error` schema example |
 | 11 | `docs/adr/0002` | a pointer at the top, so a reader does not take its Context as current |
-| 12 | `.claude/skills/finnavis-api-forge/SKILL.md` | the "already decided" table and the Definition of Done both named the old spelling |
+| 12 | `.claude/skills/finnavis-sdlc/skills/finnavis-api-forge/SKILL.md` | the "already decided" table and the Definition of Done both named the old spelling |
 
 Row 12 was **missed in the first pass** and caught by the `csv-import` reconcile on the same day.
 It mattered more than its size suggests: that table and that checklist are what a **first** run on a

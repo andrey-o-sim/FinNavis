@@ -1,0 +1,5 @@
+{
+  "name": "finnavis-gh-workflow",
+  "description": "FinNavis GitHub flow: open a pull request into master for the current work branch.",
+  "version": "1.0.0"
+}

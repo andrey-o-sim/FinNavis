@@ -6,7 +6,7 @@
 ## Where the contract lives
 
 - `docs/features/<slug>/contracts/openapi.yaml` is the source of truth for the HTTP surface. Handlers, clients, mocks and contract tests follow it — never the other way round.
-- The contract is **derived** (`data-model.md` + `sad.md` §6 sequences + `PRD.md` AC) by `/finnavis-api-forge <slug>` (the repo-tuned skill; `/sdlc-api-forge` is the generic one). After a hand edit or an upstream change, run it with `--reconcile` so `api-sync-report.md` stays true.
+- The contract is **derived** (`data-model.md` + `sad.md` §6 sequences + `PRD.md` AC) by `/finnavis-sdlc:finnavis-api-forge <slug>` (the repo-tuned skill; `/sdlc-api-forge` is the generic one). After a hand edit or an upstream change, run it with `--reconcile` so `api-sync-report.md` stays true.
 - **The contract is not the served document.** ASP.NET Core generates its own OpenAPI document at `/openapi/v1.json` in Development (`CLAUDE.md` §API). That one is produced *from* the code; this one states what the code *must* produce. `implement-tasks` diffs them.
 - `info.version` bumps only with an explicit CHANGELOG line, never silently.
 
