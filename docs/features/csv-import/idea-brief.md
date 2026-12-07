@@ -15,7 +15,7 @@ feasibility_state: confirmed
 evenings_estimate: 30
 ---
 
-<!-- Stage 01. Written by the finnavis-interview skill (.claude/skills/finnavis-interview). -->
+<!-- Stage 01. Written by the finnavis-interview skill (.claude/skills/finnavis-sdlc/skills/finnavis-interview). -->
 
 # Idea Brief — CSV Import
 

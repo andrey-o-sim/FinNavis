@@ -39,7 +39,7 @@ What the two readings produce today. Six codes carry one of two identical messag
 which is why this is a project-wide record and not a contract edit inside one feature.
 
 One decision is already on the books and leans one way. On 2026-10-22 run 3 of
-`/finnavis-api-forge core-ledger --reconcile` merged `Category.GroupNotFound` into
+`/finnavis-sdlc:finnavis-api-forge core-ledger --reconcile` merged `Category.GroupNotFound` into
 `CategoryGroup.NotFound` and wrote the principle into the `Error` schema of the committed contract:
 *the module names the aggregate that was not found, not the aggregate the request was operating on.*
 That sentence is a statement about one pair of codes. This record decides whether it is the rule.
@@ -163,7 +163,7 @@ unchanged and every new string matches it.
 | 5 | `csv-import/contracts/api-sync-report.md` | the code table and the run header |
 | 6 | `CLAUDE.md` §API | the worked example named a code that no longer exists |
 | 7 | `.claude/rules/openapi.md` | the Hard rules example and §7's foreign-key derivation |
-| 8 | `.claude/skills/finnavis-api-forge/references/error-catalog.md` | the derivation rule and its examples |
+| 8 | `.claude/skills/finnavis-sdlc/skills/finnavis-api-forge/references/error-catalog.md` | the derivation rule and its examples |
 | 9 | both features' `tasks/T*.md` that quote a renamed code | so the implementing task does not write the superseded string |
 
 Row 8 is the one ADR-0003 learned the hard way: the skill reference is what a **first** run on a new

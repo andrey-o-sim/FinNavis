@@ -1,0 +1,5 @@
+{
+  "name": "finnavis-sdlc",
+  "description": "FinNavis feature pipeline: idea brief, PRD, glossary, architecture, data model, API contract, task breakdown and test-first implementation.",
+  "version": "1.0.0"
+}

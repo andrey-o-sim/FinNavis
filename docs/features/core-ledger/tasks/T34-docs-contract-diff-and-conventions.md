@@ -26,7 +26,7 @@ endpoint tasks they can be checked for the first time.
 - Start the API in Development, fetch `/openapi/v1.json`, and diff it against
   [`contracts/openapi.yaml`](../contracts/openapi.yaml): 21 operations, 33 schemas, 27 error codes.
   Any difference is a code bug or a contract bug — resolve it, do not paper over it.
-- Re-run `/finnavis-api-forge core-ledger --reconcile` so `api-sync-report.md` is true again:
+- Re-run `/finnavis-sdlc:finnavis-api-forge core-ledger --reconcile` so `api-sync-report.md` is true again:
   - **drift point 2** moves from deferred to checked — the registry now exists
     ([T24](./T24-ports-error-envelope-and-registry.md))
   - **drift point 6** moves from N/A to checked — `src/FinNavis.Presentation/Endpoints/` now holds

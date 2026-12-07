@@ -60,7 +60,7 @@ Finally re-run the report with `--reconcile` so its Verdict reflects the code.
   strike what this epic closed.
 - **The `SKILL.md` deferral is worth doing even though it is not feature work.**
   [api-sync-report.md](../contracts/api-sync-report.md): until it is fixed, a **first run** of
-  `/finnavis-api-forge` on a new feature derives snake_case codes and contradicts `CLAUDE.md` §API
+  `/finnavis-sdlc:finnavis-api-forge` on a new feature derives snake_case codes and contradicts `CLAUDE.md` §API
   and `.claude/rules/openapi.md` §7. It is parked in [`_epic.md`](./_epic.md), not here.
 - **The generated document is produced from the code and is diffed against the contract, never the
   other way round.** If the generated document is nicer, change the contract deliberately and say

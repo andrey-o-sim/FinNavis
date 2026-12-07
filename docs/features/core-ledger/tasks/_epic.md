@@ -232,6 +232,6 @@ failure, not a judgement call.
 |---|---|---|
 | Nightly `pg_dump` backup | sad.md §7, §11 | Left out of this epic by the task-breakdown gate. It is the **only** way back from a mistaken delete (ADR-0003) — schedule it before real history exists |
 | `spectral lint` in a `check` target | `.claude/rules/openapi.md` | The repo has no `check` task; `api-sync-report.md` Section D parks it |
-| [sad.md §6 flow 2](../sad.md) has no not-found branch | `api-sync-report.md` Section D | Run `/finnavis-complete-sequence-diagrams core-ledger --flow "record a transfer"` separately. The contract already returns both codes, so [T29](./T29-ports-transfers-endpoints.md) follows the contract |
+| [sad.md §6 flow 2](../sad.md) has no not-found branch | `api-sync-report.md` Section D | Run `/finnavis-sdlc:finnavis-complete-sequence-diagrams core-ledger --flow "record a transfer"` separately. The contract already returns both codes, so [T29](./T29-ports-transfers-endpoints.md) follows the contract |
 | No authentication at all | PRD §6.1, sad.md §11 (**High**) | Owned by the later OAuth feature. Keep the installation off public networks |
 | Size re-check after the 2026-10-20 amendment | PRD §1 | `.size`, the PRD frontmatter and `sad.md` all still read **M**, but the PRD says *"the earlier M can no longer be asserted"*. 34 tasks at ~17 person-days points at L. Run `/sdlc-classify-size core-ledger` |

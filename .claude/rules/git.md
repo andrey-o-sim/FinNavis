@@ -183,7 +183,7 @@ agent.
   so a squash or a fast-forward leaves it with nothing to read. Each commit on the branch is
   therefore permanent history: keep it a clean Conventional Commit.
 - **Delete** the branch after the merge, local and remote.
-- **Title, body and task reference** are set by `.claude/skills/finnavis-pr-create/SKILL.md`.
+- **Title, body and task reference** are set by `.claude/skills/finnavis-gh-workflow/skills/finnavis-pr-create/SKILL.md`.
   Open a PR through that skill.
 - The PR is self-review. There is no second reviewer. Read your own diff before you open it.
 

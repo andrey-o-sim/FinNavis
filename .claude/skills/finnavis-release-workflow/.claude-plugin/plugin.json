@@ -1,0 +1,5 @@
+{
+  "name": "finnavis-release-workflow",
+  "description": "FinNavis release flow: build the changelog of a branch or a merge, and write the GitHub release notes.",
+  "version": "1.0.0"
+}

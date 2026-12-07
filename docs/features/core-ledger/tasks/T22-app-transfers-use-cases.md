@@ -52,6 +52,6 @@ Derives from [PRD US-02, US-08, §AC-04 to §AC-06, §AC-23, §AC-25](../PRD.md)
   branch**, while the contract already returns both account `*.NotFound` codes. **Follow the
   contract** — it is the source of truth for the HTTP surface
   (`.claude/rules/openapi.md`). Closing the diagram gap was deliberately left out of this epic;
-  run `/finnavis-complete-sequence-diagrams core-ledger --flow "record a transfer"` separately.
+  run `/finnavis-sdlc:finnavis-complete-sequence-diagrams core-ledger --flow "record a transfer"` separately.
 - A half-applied transfer is **not representable** (one row, data-model.md), so AC-06 is stronger
   than a rollback guarantee.

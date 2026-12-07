@@ -33,7 +33,7 @@ start until `core-ledger` has shipped — `src/` today holds four `AssemblyMarke
   ([sad.md §7](../sad.md) — `core-ledger` owns all three) · the flat error envelope and the
   `application/problem+json` switch-off (`core-ledger` T24 owns them; T20 here only adds this
   feature's codes) · the three PRD §8 questions due **after** the first three monthly loads · the
-  `.claude/skills/finnavis-api-forge/SKILL.md` spelling fix from
+  `.claude/skills/finnavis-sdlc/skills/finnavis-api-forge/SKILL.md` spelling fix from
   [api-sync-report.md](../contracts/api-sync-report.md) Section D. Each has a row at the bottom.
 
 ## Task map
@@ -267,6 +267,6 @@ the criterion it serves.
 | Undone runs accumulate; nothing deletes them | [sad.md §11](../sad.md) Accepted debt | They are the only trace in the product that a load happened and was reversed |
 | Two banks with identical header rows share one `MappingProfile` | ADR-0009, [sad.md §11](../sad.md) | Bounded: a wrong rule shows as a visible category or a set-aside row, and the load is undoable |
 | The candidate snapshot grows with the date range, so a three-year migration pulls ~20 000 movements into memory on its first run | ADR-0003, [sad.md §7](../sad.md) | Reached immediately or not at all. Revisit past ~200 000 movements |
-| `.claude/skills/finnavis-api-forge/SKILL.md` still states the superseded snake_case code spelling | [api-sync-report.md](../contracts/api-sync-report.md) Section D, new on run 3 | A skill fix, not feature work. It misleads the **next** feature, not this one — but it should be done before `/finnavis-api-forge` runs again |
+| `.claude/skills/finnavis-sdlc/skills/finnavis-api-forge/SKILL.md` still states the superseded snake_case code spelling | [api-sync-report.md](../contracts/api-sync-report.md) Section D, new on run 3 | A skill fix, not feature work. It misleads the **next** feature, not this one — but it should be done before `/finnavis-sdlc:finnavis-api-forge` runs again |
 | The nightly `pg_dump` backup | [sad.md §7](../sad.md) | Inherited from `core-ledger`; parked there too |
 | RICE was scored from effort **M** while the scope written is **L** | [PRD §1](../PRD.md), [sad.md §11](../sad.md) | Re-score before this feature is scheduled. This epic measures 27 tasks and ~18 person-days, which confirms the PRD was right to flag it |
